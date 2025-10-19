@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<style xmlns="http://purl.org/net/xbiblio/csl" version="1.0">
+  <info>
+    <title>MDPI Simple DOI</title>
+    <id>https://github.com/username/mdpi-simple-doi</id>
+    <author>
+      <name>Custom Style</name>
+    </author>
+    <category citation-format="numeric"/>
+    <updated>2025-10-20T00:00:00+00:00</updated>
+  </info>
+
+  <bibliography>
+    <layout suffix=".">
+      <names variable="author">
+        <name and="text" initialize-with="."/>
+      </names>
+      <text variable="issued" prefix=" "/>
+      <text variable="title" prefix=". "/>
+      <text variable="container-title" prefix=". " font-style="italic"/>
+      <text variable="volume" prefix=" "/>
+      <text variable="page" prefix=", "/>
+      <text variable="DOI" prefix=" https://doi.org/"/>
+    </layout>
+  </bibliography>
+
+  <citation>
+    <layout delimiter=", ">
+      <names variable="author">
+        <name and="text" initialize-with="."/>
+      </names>
+      <text variable="issued" prefix=" "/>
+    </layout>
+  </citation>
+</style>
